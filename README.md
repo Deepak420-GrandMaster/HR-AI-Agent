@@ -2,7 +2,7 @@
 
 An n8n workflow that watches an inbox, detects incoming job applications, extracts the candidate's CV, scores them against a job description using an LLM, and logs a structured result to Google Sheets — fully unattended.
 
-workflow-diagram.png
+https://github.com/Deepak420-GrandMaster/HR-AI-Agent/blob/main/workflow-diagram.png
 
 ## What it does
 
