@@ -2,7 +2,7 @@
 
 An n8n workflow that watches an inbox, detects incoming job applications, extracts the candidate's CV, scores them against a job description using an LLM, and logs a structured result to Google Sheets — fully unattended.
 
-![Workflow diagram](assets/workflow-diagram.png)
+workflow-diagram.png
 
 ## What it does
 
