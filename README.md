@@ -96,6 +96,5 @@ MIT — see [LICENSE](LICENSE).
 ---
 
 <p align="center">
-  👨‍💻 <b>Created by Deepak Prajapati</b><br>
-  <a href="https://deepak420-grandmaster.github.io/Deepak_Prajapati_portfolio.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/deepak-prajapati-695963204">LinkedIn</a> · <a href="https://github.com/Deepak420-GrandMaster">GitHub</a>
+  👨‍💻 <b>Created by Deepak Prajapati</b>
 </p>
