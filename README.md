@@ -1,8 +1,10 @@
 # HR AI Agent — Automated CV Screening (n8n)
 
+![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white) ![OpenRouter](https://img.shields.io/badge/OpenRouter-6a4ce2) ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?logo=googlesheets&logoColor=white) ![MIT License](https://img.shields.io/badge/MIT%20License-green)
+
 An n8n workflow that watches an inbox, detects incoming job applications, extracts the candidate's CV, scores them against a job description using an LLM, and logs a structured result to Google Sheets — fully unattended.
 
-![Workflow diagram](https://github.com/Deepak420-GrandMaster/HR-AI-Agent/blob/main/workflow-diagram.png)
+![Workflow diagram](workflow-diagram.png)
 
 ## What it does
 
@@ -25,6 +27,9 @@ The moment a candidate emails their CV, this agent:
 
 ## Scoring output
 
+<details>
+<summary><b>Show the format</b></summary>
+
 The AI Agent is constrained to a structured schema, so every candidate is logged in the same shape:
 
 ```json
@@ -38,6 +43,8 @@ The AI Agent is constrained to a structured schema, so every candidate is logged
   }
 }
 ```
+
+</details>
 
 ## Tech stack
 
@@ -71,6 +78,11 @@ The AI Agent is constrained to a structured schema, so every candidate is logged
 
 6. **Activate** the workflow.
 
+## Before you use it on real candidates
+
+- A person should always make the final decision. The score is a starting point, and an AI model can be wrong or unfair.
+- CVs are personal data. Tell candidates how you use them, and delete them when you no longer need them.
+
 ## Notes
 
 - The workflow ships **inactive** (`"active": false`) so it won't run until you switch it on.
@@ -80,3 +92,10 @@ The AI Agent is constrained to a structured schema, so every candidate is logged
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<p align="center">
+  👨‍💻 <b>Created by Deepak Prajapati</b><br>
+  <a href="https://deepak420-grandmaster.github.io/Deepak_Prajapati_portfolio.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/deepak-prajapati-695963204">LinkedIn</a> · <a href="https://github.com/Deepak420-GrandMaster">GitHub</a>
+</p>
